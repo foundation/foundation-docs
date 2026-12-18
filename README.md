@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. The Foundation project continues as [Yeti](https://github.com/foundation/yeti), [Inky](https://github.com/foundation/inky) and [Proton](https://github.com/foundation/proton).
+
 # Foundation Docs
 
 [![Build Status](https://travis-ci.org/foundation/foundation-docs.svg?branch=master)](https://travis-ci.org/foundation/foundation-docs)
